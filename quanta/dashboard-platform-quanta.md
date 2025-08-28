@@ -21,7 +21,7 @@
 
 ### Driving Architectural Characteristics
 
-![Image](/assets/ai-arch-char-worksheet.png)
+![Image](/assests/dashboard-arch-characteristics-worksheet.png)
 
 #### Top 3
 
@@ -41,7 +41,7 @@
 
 ### Architectural Style Preferred
 
-![Image](/assests/dashboard-arch-characteristics-worksheet.png)
+![Image](/assests/dashbaord-arch-styles.png)
 
 - Microservice implementing CQRS (Command Query Responsibility Segregation)
 
